@@ -75,3 +75,5 @@
 **有错字或显示问题？** 请到 [Issues](https://github.com/TianGetsuKin/scarmonde-zh/issues) 留下完整截图、所在地点和触发步骤。对白问题如果能附上前一句就更好了。
 
 中文使用 TakWolf 的缝合像素字体，字体许可随补丁附在 `www/fonts/scarmonde-license/`。拼音字表取自 Unicode Unihan 17.0，许可附在 `ScarmondeZH.js` 末尾。
+
+[参与校对 · 汉化译稿与构建方法](maintenance/README.md)
